@@ -1,0 +1,67 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer files
+*.manifest
+*.spec
+
+# C extensions
+*.so
+
+# Test / coverage
+.pytest_cache/
+.cache
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+
+# Others
+*.pyc
+*.pyo
+*.pyd
+
+# Editor temporary files
+*.swp
+*~
+
+# Optional: untrack local settings
+local_settings.py
+
+# Keep assets (do NOT ignore assets/ unless you want to)
+# assets/
